@@ -1,2 +1,2 @@
 # Mini-TPU
-a mini version of google's tpu
+a mini version inspired by googles tpu
